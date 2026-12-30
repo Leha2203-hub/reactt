@@ -1,18 +1,22 @@
+import { Link } from 'react-router';
+import '../../starting-code/styles/pages/checkout/checkout-header.css';
+import '../../starting-code/styles/pages/checkout/checkout.css';
+
 function CheckoutPage() {
     return (
         <>
             <div className="checkout-header">
                 <div className="header-content">
                     <div className="checkout-header-left-section">
-                        <a href="index.html">
+                        <Link to="/">
                             <img className="logo" src="images/logo.png" />
                             <img className="mobile-logo" src="images/mobile-logo.png" />
-                        </a>
+                        </Link>
                     </div>
 
                     <div className="checkout-header-middle-section">
-                        Checkout (<a className="return-to-home-link"
-                            href="index.html">3 items</a>)
+                        Checkout (<Link className="return-to-home-link"
+                            to="/">3 items</Link>)
                     </div>
 
                     <div className="checkout-header-right-section">
@@ -60,7 +64,7 @@ function CheckoutPage() {
                                         Choose a delivery option:
                                     </div>
                                     <div className="delivery-option">
-                                        <input type="radio" checked
+                                        <input type="radio" defaultChecked
                                             className="delivery-option-input"
                                             name="delivery-option-1" />
                                         <div>
@@ -149,7 +153,7 @@ function CheckoutPage() {
                                         </div>
                                     </div>
                                     <div className="delivery-option">
-                                        <input type="radio" checked className="delivery-option-input"
+                                        <input type="radio" defaultChecked className="delivery-option-input"
                                             name="delivery-option-2" />
                                         <div>
                                             <div className="delivery-option-date">
