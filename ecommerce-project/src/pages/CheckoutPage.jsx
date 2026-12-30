@@ -217,4 +217,4 @@ function CheckoutPage() {
     )
 }
 
-export default CheckoutPage
+export {CheckoutPage}
